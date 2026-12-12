@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Portfolio</h1>
+    <p>BCSL504 - Web Technology Assignment</p>
+</header>
+
+<main class="container">
+
+    <section id="home">
+        <h2>Our Team Members</h2>
+        <p>Select a student to view their profile.</p>
+
+        <div class="student-list">
+            <button onclick="showOptions('Kratika', 1)">Kratika</button>
+            <button onclick="showOptions('Nisha', 2)">Nisha</button>
+            <button onclick="showOptions('Rakesh', 3)">Rakesh</button>
+            <button onclick="showOptions('Ritesh', 4)">Ritesh</button>
+        </div>
+    </section>
+
+    <section id="options" class="hidden">
+        <h2 id="studentName">Student Profile</h2>
+
+        <div class="option-list">
+            <a id="resumeLink" class="btn" href="#">View Resume</a>
+            <a id="biodataLink" class="btn" href="#">View Bio-data</a>
+        </div>
+
+        <button class="back-btn" onclick="goHome()">Back to Home</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>BCSL504 Web Technology | Team Members: Kratika, Nisha, Rakesh and Ritesh</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

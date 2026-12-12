@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+    flex: 1;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #172554;
+}
+
+.student-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.student-list button {
+    padding: 25px;
+    border: 2px solid #172554;
+    border-radius: 10px;
+    background: white;
+    color: #172554;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.student-list button:hover {
+    background: #172554;
+    color: white;
+}
+
+.option-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.back-btn {
+    padding: 12px 25px;
+    background: #64748b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.page-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+    flex: 1;
+}
+
+.profile-sheet {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.profile-sheet h2 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+.profile-sheet h2:first-child {
+    margin-top: 0;
+}
+
+.profile-sheet p,
+.profile-sheet li {
+    line-height: 1.8;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.page-actions {
+    margin: 25px 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.page-actions a,
+.page-actions button {
+    background: #172554;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .student-list,
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-sheet {
+        padding: 20px;
+    }
+}
+
+@media print {
+    header,
+    footer,
+    .page-actions {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .profile-sheet {
+        box-shadow: none;
+    }
+}
